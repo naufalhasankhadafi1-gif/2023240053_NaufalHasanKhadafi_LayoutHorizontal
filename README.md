@@ -1,0 +1,2 @@
+# 2023240053_NaufalHasanKhadafi_LayoutHorizontal
+selanjutnya saya mencoba membuat layout horizontal android pada github
